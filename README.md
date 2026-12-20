@@ -1,116 +1,45 @@
-# Samer Abd Alla Abdalgani
-## Full Stack Developer |AI Engineer | CTO
+# Samer Abdallah
 
-I am a seasoned full stack developer and CTO with over a decade of experience in web, desktop, and mobile development. My expertise spans various systems including online payment gateways, SMS providers, ERP, health systems, GRP, e-commerce, and tracking systems. I also have extensive experience with CMS platforms like WordPress and Joomla.
+## Solution Architect | .NET & Distributed Systems
 
-🌍 Based in Kuwait  
-🖥️ See my portfolio on [LinkedIn]([https://www.linkedin.com/in/janfu39474]  
-✉️ Contact me at [smsssamer@gmail.com](mailto:smsssamer@gmail.com)  
-🚀 Currently working on an [e-commerce app](http://morgap.com/)  
-🧠 Learning: Node.js (NestJs, AdonisJs), C#, Ruby on Rails, React.js, Vue.js  
-🤝 Open to collaborating on open-source projects  
-<a href="https://www.twitter.com/smsssamer" target="_blank" rel="noreferrer"><img src="https://img.shields.io/twitter/follow/smsssamer?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"/></a>
+Kuwait-based IT Solution Architect with **10+ years** delivering enterprise and public-sector software — from presales and solution design through hands-on delivery.
 
-### Skills
+I design and build distributed services and integration platforms, with a focus on reliability, security, auditability, and systems that hold up in production.
 
-<p align="left">
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="Javascript" />
-    </a>
-    <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="Typescript" />
-    </a>
-    <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" />
-    </a>
-    <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" width="36" height="36" alt="Swift" />
-    </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" />
-    </a>
-    <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" />
-    </a>
-    <a href="https://vuejs.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" width="36" height="36" alt="Vue" />
-    </a>
-    <a href="https://angular.io/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" width="36" height="36" alt="Angular" />
-    </a>
-    <a href="https://jquery.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" />
-    </a>
-    <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" />
-    </a>
-    <a href="https://sass-lang.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" />
-    </a>
-    <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" />
-    </a>
-    <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" />
-    </a>
-    <a href="https://mui.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" />
-    </a>
-    <a href="https://redux.js.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" />
-    </a>
-    <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" />
-    </a>
-    <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" />
-    </a>
-    <a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" />
-    </a>
-    <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" />
-    </a>
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" />
-    </a>
-    <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" />
-    </a>
-    <a href="https://www.heroku.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" width="36" height="36" alt="Heroku" />
-    </a>
-    <a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" />
-    </a>
-</p>
+🌍 Based in Kuwait
+💼 [LinkedIn](https://www.linkedin.com/in/samerabdlla/)
+✉️ [smsssamer@gmail.com](mailto:smsssamer@gmail.com)
+🤝 Open to collaborating on meaningful software and open-source projects
 
-### Socials
+---
+
+### What I do
+
+- **Solution architecture** — presales discovery, HLD/LLD, estimation, proposals, and delivery governance
+- **Backend engineering** — C# / ASP.NET Core, REST APIs, distributed services, SQL Server
+- **Cloud & integration** — Azure, Azure Service Bus, Azure DevOps, CI/CD, government-system integrations
+- **Frontend** — React / TypeScript, Angular
+- **Additional stack** — Java / Spring Boot microservices
+
+### Selected work
+
+- **Kuwait Public Authority of Manpower (As'hal)** — .NET microservices, REST APIs, Azure Service Bus integrations, and government / biometric-device middleware
+- **Kuwait Civil Service Commission (Al-Mutakamel)** — HR platform delivery and government-entity integrations
+- **Enterprise platforms** — distributed services, design reviews, and technical presales across multiple sectors
+- **Forqan** — currently building a Kuwait travel platform (B2C + B2B, hotels first) with a .NET backend and Angular frontend, designed for production-grade reliability and bilingual Arabic/English UX
+
+### Core stack
+
+`C#` · `ASP.NET Core` · `.NET` · `SQL Server` · `Azure` · `Azure Service Bus` · `Azure DevOps` · `REST APIs` · `Microservices` · `React` · `TypeScript` · `Angular` · `Java` · `Spring Boot` · `Docker` · `PostgreSQL`
+
+### Currently exploring
+
+- Applied AI / large language models in enterprise products
+- Event-driven architecture and exactly-once processing patterns
+- Production readiness: observability, resilience, and release engineering
+
+---
 
 <p align="left">
-    <a href="https://www.github.com/smss123" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" />
-    </a>
-    <a href="http://www.instagram.com/samerabdallaxx" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" />
-    </a>
-    <a href="https://www.linkedin.com/in/samerabdlla/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" />
-    </a>
-    <a href="https://www.twitter.com/smsssamer" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" />
-    </a>
+  <a href="https://github.com/smss123"><img src="https://github-readme-stats.vercel.app/api?username=smss123&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="smss123's GitHub stats" /></a>
 </p>
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/smss123"><img src="https://github-readme-stats.vercel.app/api?username=smss123&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="smss123's GitHub stats" /></a>
-
-<a href="http://www.github.com/smss123"><img src="https://github-readme-streak-stats.herokuapp.com/?user=smss123&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/smss123" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smss123&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
-
-### Support Me
-<a href="https://www.buymeacoffee.com/smsssamerl"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
