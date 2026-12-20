@@ -8,7 +8,7 @@
 
 10+ years architecting and shipping enterprise-grade software: distributed services, integration platforms, and AI-assisted developer tooling.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samerabdlla/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/janfu39474/)
 [![Email](https://img.shields.io/badge/Email-smsssamer%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smsssamer@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/smss123?style=for-the-badge&logo=github&label=Followers)](https://github.com/smss123)
 
